@@ -15,3 +15,14 @@ Content-Type: application/json
   "email": "user@example.com",
   "password": "Passw0rd!"
 }
+
+### Create Avaliacao (use token in Authorization)
+POST http://localhost:5199/api/avaliacoes
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "usuarioId": "dummyUserId",
+  "tipo": "NR1",
+  "respostas": { "p1": 3, "p2": 2, "p3": 4 }
+}
